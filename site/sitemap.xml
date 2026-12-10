@@ -1,10 +1,16 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml"><url>
     <loc>https://example.com/Home</loc>
-    <lastmod>2026-12-10T19:04:48.532Z</lastmod>
+    <lastmod>2026-12-10T19:19:42.222Z</lastmod>
+  </url><url>
+    <loc>https://example.com/MD-Errors</loc>
+    <lastmod>2026-12-10T19:19:42.222Z</lastmod>
   </url><url>
     <loc>https://example.com/Markdown-Elemente</loc>
-    <lastmod>2026-12-10T19:04:48.532Z</lastmod>
+    <lastmod>2026-12-10T19:19:42.222Z</lastmod>
+  </url><url>
+    <loc>https://example.com/Schritte</loc>
+    <lastmod>2026-12-10T19:19:42.222Z</lastmod>
   </url><url>
     <loc>https://example.com/</loc>
-    <lastmod>2026-12-10T19:04:58.786Z</lastmod>
+    <lastmod>2026-12-10T19:19:57.029Z</lastmod>
   </url></urlset>
