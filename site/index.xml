@@ -10,31 +10,31 @@
     <link>https://example.com/</link>
     <guid>https://example.com/</guid>
     <description><![CDATA[ This is a blank Quartz installation. See the documentation for how to get started. ]]></description>
-    <pubDate>Thu, 10 Dec 2026 19:30:34 GMT</pubDate>
+    <pubDate>Thu, 10 Dec 2026 19:37:39 GMT</pubDate>
   </item><item>
     <title>Home</title>
     <link>https://example.com/Home</link>
     <guid>https://example.com/Home</guid>
     <description><![CDATA[ Diese Webseite ist im Aufbau! Eine Übersicht von möglichen Elementen findet sich hier. ]]></description>
-    <pubDate>Thu, 10 Dec 2026 19:30:24 GMT</pubDate>
+    <pubDate>Thu, 10 Dec 2026 19:37:26 GMT</pubDate>
   </item><item>
     <title>MD-Errors</title>
     <link>https://example.com/MD-Errors</link>
     <guid>https://example.com/MD-Errors</guid>
     <description><![CDATA[  Obsidian Hervorhebungsfarben Bilder mit veränderter Bildabmessung hier . ]]></description>
-    <pubDate>Thu, 10 Dec 2026 19:30:24 GMT</pubDate>
+    <pubDate>Thu, 10 Dec 2026 19:37:26 GMT</pubDate>
   </item><item>
     <title>Markdown Elemente</title>
     <link>https://example.com/Markdown-Elemente</link>
     <guid>https://example.com/Markdown-Elemente</guid>
     <description><![CDATA[ Blockquote I am the way and the truth and the life. No one comes to the Father except through me. ]]></description>
-    <pubDate>Thu, 10 Dec 2026 19:30:24 GMT</pubDate>
+    <pubDate>Thu, 10 Dec 2026 19:37:26 GMT</pubDate>
   </item><item>
     <title>Schritte</title>
     <link>https://example.com/Schritte</link>
     <guid>https://example.com/Schritte</guid>
     <description><![CDATA[ Github Actions Alle wichtigen Dateien sind im Ordner .github Localhost cd ~/Notes/notes_public/site python3 serve.py Aufruf. ]]></description>
-    <pubDate>Thu, 10 Dec 2026 19:30:24 GMT</pubDate>
+    <pubDate>Thu, 10 Dec 2026 19:37:26 GMT</pubDate>
   </item>
     </channel>
   </rss>
