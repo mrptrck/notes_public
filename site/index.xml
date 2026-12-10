@@ -10,19 +10,19 @@
     <link>https://example.com/</link>
     <guid>https://example.com/</guid>
     <description><![CDATA[ This is a blank Quartz installation. See the documentation for how to get started. ]]></description>
-    <pubDate>Thu, 10 Dec 2026 17:57:21 GMT</pubDate>
+    <pubDate>Thu, 10 Dec 2026 18:06:04 GMT</pubDate>
   </item><item>
     <title>Home</title>
     <link>https://example.com/Home</link>
     <guid>https://example.com/Home</guid>
     <description><![CDATA[ Lorem ipsum. ]]></description>
-    <pubDate>Thu, 10 Dec 2026 17:57:08 GMT</pubDate>
+    <pubDate>Thu, 10 Dec 2026 18:05:53 GMT</pubDate>
   </item><item>
     <title>List</title>
     <link>https://example.com/List</link>
     <guid>https://example.com/List</guid>
     <description><![CDATA[ Hier sind die gängigsten Markdown Elemente aufgelistet, um deren Funktion und Styling zu prüfen. Blockquote I am the way and the truth and the life. ]]></description>
-    <pubDate>Thu, 10 Dec 2026 17:57:08 GMT</pubDate>
+    <pubDate>Thu, 10 Dec 2026 18:05:53 GMT</pubDate>
   </item>
     </channel>
   </rss>
